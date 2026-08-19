@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/agent-commit-banner.svg" alt="Agent Commit" width="100%" />
+</p>
+
 # Agent Commit
 
 **Version control for AI reasoning.**
