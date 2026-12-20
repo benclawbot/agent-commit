@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/agent-commit-banner.svg" alt="Agent Commit" width="100%" />
+  <img src="assets/project-house-hero.webp" alt="Agent Commit" width="100%" />
 </p>
 
 # Agent Commit
